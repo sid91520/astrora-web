@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { HeroSection } from "@/components/HeroSection";
 import { ZodiacGrid } from "@/components/ZodiacGrid";
+//home
 
 export default function Home() {
   return (
