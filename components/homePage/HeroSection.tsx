@@ -1,6 +1,6 @@
 import { Sparkles } from "lucide-react";
-import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { Button } from "@/packages/components/ui/button";
+import { ImageWithFallback } from "../figma/ImageWithFallback";
 
 export function HeroSection() {
   return (

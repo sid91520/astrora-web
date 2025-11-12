@@ -1,8 +1,16 @@
-import { AboutSection } from "@/components/AboutSection";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { HeroSection } from "@/components/HeroSection";
-import { ZodiacGrid } from "@/components/ZodiacGrid";
+import { AboutSection } from "@/components/homePage/AboutSection";
+import { AstrologerProfile } from "@/components/homePage/AstrologerProfile";
+import { BlogSection } from "@/components/homePage/BlogSection";
+import { BookingSection } from "@/components/homePage/BookingSection";
+import { ContactSection } from "@/components/homePage/ContactSection";
+import { FAQSection } from "@/components/homePage/FAQSection";
+import { HeroSection } from "@/components/homePage/HeroSection";
+import { HoroscopeSection } from "@/components/homePage/HoroscopeSection";
+import { ServicesSection } from "@/components/homePage/ServicesSection";
+import { TestimonialsSection } from "@/components/homePage/TestimonialsSection";
+import { ZodiacGrid } from "@/components/homePage/ZodiacGrid";
 //home
 
 export default function Home() {
@@ -13,7 +21,6 @@ export default function Home() {
         <HeroSection />
         <AboutSection />
         <ZodiacGrid />
-        {/*
         <HoroscopeSection />
         <ServicesSection />
         <AstrologerProfile />
@@ -21,7 +28,7 @@ export default function Home() {
         <TestimonialsSection />
         <BlogSection />
         <FAQSection />
-        <ContactSection /> */}
+        <ContactSection />
       </main>
       <Footer />
     </div>
